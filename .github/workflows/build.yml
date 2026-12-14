@@ -23,7 +23,7 @@ jobs:
       - name: Extract project ZIP
         run: |
           mkdir -p "$RUNNER_TEMP/ai-companion-project"
-          unzip -o ai-companion-mcp-fixed(1).zip -d "$RUNNER_TEMP/ai-companion-project"
+          unzip -o ai-companion-mcp-fixed(2).zip -d "$RUNNER_TEMP/ai-companion-project"
 
       - name: Find Gradle project
         run: |
